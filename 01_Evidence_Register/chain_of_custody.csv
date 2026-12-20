@@ -1,0 +1,4 @@
+﻿evidence_id,source_type,description,provenance,pii_status,handling_notes
+EV-01,Annual Report,BSI 2023 Annual Report & stock performance chart,Public OSINT,Zero-PII,Sanitized reference for downtime & BRIS metrics
+EV-02,Threat Intel Report,"LockBit 3.0 dark-web leak claim (1.5 TB, USD 20M)",Secondary OSINT,Zero-PII (No raw leak),Claimed figures only; no raw dataset downloaded
+EV-03,Regulatory Context,"OJK, BI, BSSN, and Kominfo public statements",Public OSINT,Zero-PII,Cross-checked against primary regulations

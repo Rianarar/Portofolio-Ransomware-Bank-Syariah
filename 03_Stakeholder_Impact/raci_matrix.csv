@@ -1,0 +1,5 @@
+﻿activity,bsi_board_ciso,bssn_csirt,ojk_bi,komdigi_kominfo,customers_public
+Containment & recovery,A/R,C,I,I,I
+Forensic preservation (ISO/IEC 27037),R,A/C,I,I,I
+Regulatory incident reporting,A/R,C,A (Consumer/IT),C,I
+Breach notification & crisis comms,A/R,C,C,C,I

@@ -1,0 +1,5 @@
+﻿framework,control_area,retrospective_gap_assessment,target_outcome
+NIST CSF 2.0,Govern (GV),Board oversight & crisis comms alignment,Clear executive accountability
+NIST CSF 2.0,Protect (PR),"Segmentation, immutable backups, MFA/OTP",Reduced blast radius
+NIST CSF 2.0,Detect & Respond (DE/RS),Alerting latency & ISO/IEC 27037 readiness,Faster containment & evidence
+ISO/IEC 27001:2022,Supplier & ICT Readiness,Third-party SLA & audit rights,Verifiable vendor controls

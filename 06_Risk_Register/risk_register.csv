@@ -1,0 +1,5 @@
+﻿risk_id,risk_title,likelihood_1_5,impact_1_5,score_lxi,primary_mitigation
+R-01,Ransomware double extortion on core banking,3,5,15,Immutable offline backups & micro-segmentation
+R-02,Credential/PIN/OTP phishing post-leak,4,4,16,App/biometric MFA & anti-phishing advisories
+R-03,Cross-border attribution & delayed prosecution,5,4,20,MLAT coordination & proactive threat intel
+R-04,Bank-run rumors & crisis comms lag,3,4,12,Pre-approved transparent disclosure playbook

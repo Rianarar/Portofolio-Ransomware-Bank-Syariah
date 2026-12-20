@@ -1,0 +1,5 @@
+﻿capa_id,horizon,action_item,owner,verification_metric
+CAPA-01,Immediate (T0+30d),Verify immutable backups & segment core vs. public channels,CISO / Infra,Restore drill pass rate
+CAPA-02,Short-Term (T0+90d),Migrate high-risk auth away from SMS OTP,Digital Banking,MFA adoption %
+CAPA-03,Medium-Term (T0+180d),Embed 3x24h PDP & 5-day OJK reporting playbooks,Legal / GRC,Tabletop exercise SLA
+CAPA-04,Annual,Execute POJK 11/2022 security & vendor SLA audit,Internal Audit,Zero critical open findings
